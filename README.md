@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/banner.svg?v=2" alt="Ahmed Younes — Solopreneur &amp; Forward-Deployed Engineer" width="100%" />
+<img src="./assets/banner.svg?v=3" alt="Ahmed Younes — Solopreneur &amp; Forward-Deployed Engineer" width="100%" />
 
 ### I embed with your team, find the real problem, and ship the system that solves it — web, mobile, data, and AI, end to end.
 
