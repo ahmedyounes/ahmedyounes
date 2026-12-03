@@ -5,7 +5,7 @@
   - All text fully visible at rest; animation is enhancement only.
   - Matches the LinkedIn cover: "deploy pipeline" from vet clinic to FDE.
 -->
-<svg xmlns="http://www.w3.org/2000/svg" width="2560" height="1440" viewBox="-680 -570 2560 1440" role="img" aria-label="Ahmed Younes — Solopreneur &amp; Forward-Deployed Engineer. Path: vet clinic, pharma, Vet Med Tech, EatNShred, Macroski, starmakkah, FDE.">
+<svg xmlns="http://www.w3.org/2000/svg" width="2560" height="1440" viewBox="-680 -570 2560 1440" role="img" aria-label="Ahmed Younes — Solopreneur &amp; Forward-Deployed Engineer. Path: vet clinic, pharma, Vet Med Tech, EatNShred, Macroski, FDE.">
 
   <defs>
     <linearGradient id="bgGrad" x1="0" y1="0" x2="0" y2="1">
@@ -65,11 +65,10 @@
     <!-- stage nodes -->
     <g fill="#0D1117" stroke="#4A5466" stroke-width="2">
       <circle cx="86"  cy="236" r="7"/>
-      <circle cx="257" cy="236" r="7"/>
-      <circle cx="429" cy="236" r="7"/>
-      <circle cx="600" cy="236" r="7"/>
-      <circle cx="771" cy="236" r="7"/>
-      <circle cx="943" cy="236" r="7"/>
+      <circle cx="292" cy="236" r="7"/>
+      <circle cx="497" cy="236" r="7"/>
+      <circle cx="703" cy="236" r="7"/>
+      <circle cx="908" cy="236" r="7"/>
     </g>
 
     <!-- FDE node: always lit, pulses gently -->
@@ -88,11 +87,10 @@
     <!-- stage labels -->
     <g font-size="14" fill="#8B949E" letter-spacing="0.5">
       <text x="80"  y="272">vet clinic</text>
-      <text x="257" y="272" text-anchor="middle">pharma</text>
-      <text x="429" y="272" text-anchor="middle">vetmedtech</text>
-      <text x="600" y="272" text-anchor="middle">eatnshred</text>
-      <text x="771" y="272" text-anchor="middle">macroski</text>
-      <text x="943" y="272" text-anchor="middle">starmakkah</text>
+      <text x="292" y="272" text-anchor="middle">pharma</text>
+      <text x="497" y="272" text-anchor="middle">vetmedtech</text>
+      <text x="703" y="272" text-anchor="middle">eatnshred</text>
+      <text x="908" y="272" text-anchor="middle">macroski</text>
     </g>
     <text x="1122" y="272" text-anchor="end" font-size="14" font-weight="700" fill="#E3B341" letter-spacing="0.5">fde &#9656; now</text>
   </g>

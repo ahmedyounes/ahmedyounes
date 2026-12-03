@@ -36,7 +36,7 @@ embed ──▶ map ──▶ build ──▶ ship ──▶ hand over
 
 I started as a **veterinarian running my own clinics**, moved through pharma and medical-equipment companies, then built **Vet Med Tech** — animal-identification systems for the Dubai government. That's where I learned the forward-deployed job before it had a name: go on-site, learn the domain, ship the system.
 
-Since then: **[eatnshred](https://eatnshred.com)** (health-food ecosystem), **Macroski** (multi-tenant ERP for food brands), and **starmakkah** — my AI-solutions base for MENA &amp; Gulf teams.
+Since then: **[eatnshred](https://eatnshred.com)** (health-food ecosystem) and **Macroski** (multi-tenant ERP for food brands).
 
 ### 🚀 Selected work
 
@@ -132,7 +132,7 @@ Django 5 / DRF / FastAPI + Pandas: transaction auto-categorization, spending-tre
 
 ### 📈 Currently
 
-Working forward-deployed through **starmakkah**, building **Macroski**, and pushing on **agentic engineering** — autonomous, AI-driven development workflows.
+Working forward-deployed, building **Macroski**, and pushing on **agentic engineering** — autonomous, AI-driven development workflows.
 
 <div align="center">
 
